@@ -1,0 +1,15 @@
+{
+  "session_id": "synthetic-admin-pass-001",
+  "result": "PASS",
+  "fail_code": null,
+  "fail_message": null,
+  "latency": {
+    "qr_ticket_ms": 10.0,
+    "db_lookup_ms": 5.0,
+    "qr_identity_ms": 10.0,
+    "text_match_ms": 2.0,
+    "liveness_ms": 100.0,
+    "face_verify_ms": 80.0,
+    "total_ms": 250.0
+  }
+}

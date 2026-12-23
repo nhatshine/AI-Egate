@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "INTERNAL_ERROR",
+    "message": "Không kết nối được cơ sở dữ liệu"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "SESSION_EXPIRED",
+    "message": "Phiên đã hết hạn, hãy bắt đầu lại"
+  }
+}

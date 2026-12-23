@@ -1,0 +1,5 @@
+# Keep the handed-over OpenAPI snapshot byte-for-byte for its provenance hash.
+docs/contracts/openapi-int01a.json -text whitespace=cr-at-eol
+# Preserve the Admin handover checksums and the exact runtime fixture copies.
+docs/contracts/admin-2026-11-29/** -text whitespace=cr-at-eol
+src/admin/fixtures/*.json -text whitespace=cr-at-eol

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "INVALID_REQUEST",
+    "message": "Dữ liệu gửi lên không hợp lệ"
+  }
+}

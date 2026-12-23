@@ -1,0 +1,12 @@
+{
+  "status": "UNCALIBRATED",
+  "face_verification": {
+    "metric": "cosine_similarity",
+    "threshold": null,
+    "calibration_report": null
+  },
+  "liveness": {
+    "threshold": null,
+    "calibration_report": null
+  }
+}

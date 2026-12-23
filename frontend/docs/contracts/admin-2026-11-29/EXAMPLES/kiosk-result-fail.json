@@ -1,0 +1,15 @@
+{
+  "session_id": "synthetic-admin-fail-002",
+  "result": "FAIL",
+  "fail_code": "ID_MISMATCH",
+  "fail_message": "Số định danh không khớp",
+  "latency": {
+    "qr_ticket_ms": 12.0,
+    "db_lookup_ms": 6.0,
+    "qr_identity_ms": 11.0,
+    "text_match_ms": 3.0,
+    "liveness_ms": null,
+    "face_verify_ms": null,
+    "total_ms": 60.0
+  }
+}

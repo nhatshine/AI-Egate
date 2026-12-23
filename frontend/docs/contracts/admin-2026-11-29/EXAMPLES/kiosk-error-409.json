@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "INVALID_STATE",
+    "message": "Phiên chưa có kết quả"
+  }
+}

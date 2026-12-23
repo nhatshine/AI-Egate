@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "session_id": "synthetic-admin-fail-002",
+      "result": "FAIL",
+      "created_at": "2026-11-29T02:01:00Z",
+      "ticket_id": "SYNTH-TICKET-002",
+      "id_number_masked": "****0002",
+      "fail_reason": "ID_MISMATCH",
+      "latency": {
+        "qr_ticket_ms": 12.0,
+        "db_lookup_ms": 6.0,
+        "qr_identity_ms": 11.0,
+        "text_match_ms": 3.0,
+        "total_ms": 60.0
+      }
+    },
+    {
+      "session_id": "synthetic-admin-pass-001",
+      "result": "PASS",
+      "created_at": "2026-11-29T02:00:00Z",
+      "ticket_id": "SYNTH-TICKET-001",
+      "id_number_masked": "****0001",
+      "fail_reason": null,
+      "latency": {
+        "qr_ticket_ms": 10.0,
+        "db_lookup_ms": 5.0,
+        "qr_identity_ms": 10.0,
+        "text_match_ms": 2.0,
+        "liveness_ms": 100.0,
+        "face_verify_ms": 80.0,
+        "total_ms": 250.0
+      }
+    }
+  ]
+}

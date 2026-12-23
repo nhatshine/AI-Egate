@@ -1,0 +1,38 @@
+{
+  "name": "airport-ai-verification-kiosk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "build:real-test": "npm run typecheck && vite build --mode real-test --outDir dist-real-test && node scripts/check-production.mjs dist-real-test",
+    "lint": "eslint .",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/__tests__/verification.test.js .test-build/__tests__/camera.test.js .test-build/__tests__/production.test.js .test-build/__tests__/production-adapter.test.js .test-build/__tests__/ticket.test.js .test-build/__tests__/image-api.test.js .test-build/__tests__/burst.test.js .test-build/__tests__/session-expiry.test.js .test-build/__tests__/admin.test.js .test-build/__tests__/admin-contract.test.js .test-build/__tests__/admin-refresh.test.js .test-build/__tests__/admin-deadline.test.js .test-build/__tests__/admin-http.test.js scripts/kiosk-presentation.test.mjs scripts/check-production.test.mjs scripts/vite-config.test.mjs",
+    "build:admin": "npm run typecheck && vite build --config vite.admin.config.ts && node scripts/check-admin-build.mjs",
+    "check:production": "node scripts/check-production.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.66.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "eslint": "10.14.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.72.1",
+    "vite": "8.3.5"
+  }
+}

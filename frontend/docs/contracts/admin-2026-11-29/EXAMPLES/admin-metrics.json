@@ -1,0 +1,42 @@
+{
+  "total_sessions": 2,
+  "pass_count": 1,
+  "fail_count": 1,
+  "latency": {
+    "qr_ticket_ms": {
+      "count": 2,
+      "median_ms": 11.0,
+      "p95_ms": 12.0
+    },
+    "db_lookup_ms": {
+      "count": 2,
+      "median_ms": 5.5,
+      "p95_ms": 6.0
+    },
+    "qr_identity_ms": {
+      "count": 2,
+      "median_ms": 10.5,
+      "p95_ms": 11.0
+    },
+    "text_match_ms": {
+      "count": 2,
+      "median_ms": 2.5,
+      "p95_ms": 3.0
+    },
+    "liveness_ms": {
+      "count": 1,
+      "median_ms": 100.0,
+      "p95_ms": 100.0
+    },
+    "face_verify_ms": {
+      "count": 1,
+      "median_ms": 80.0,
+      "p95_ms": 80.0
+    },
+    "total_ms": {
+      "count": 2,
+      "median_ms": 155.0,
+      "p95_ms": 250.0
+    }
+  }
+}

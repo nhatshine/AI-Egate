@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "session_id": "synthetic-admin-fail-002",
+      "result": "FAIL",
+      "created_at": "2026-11-29T02:01:00Z",
+      "ticket_id": "SYNTH-TICKET-002",
+      "id_number_masked": "****0002",
+      "fail_reason": "ID_MISMATCH",
+      "latency": {
+        "qr_ticket_ms": 12.0,
+        "db_lookup_ms": 6.0,
+        "qr_identity_ms": 11.0,
+        "text_match_ms": 3.0,
+        "total_ms": 60.0
+      }
+    }
+  ]
+}
